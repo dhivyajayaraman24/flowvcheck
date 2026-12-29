@@ -1,0 +1,1370 @@
+{
+  "version": 1,
+  "source_sha256": "d4c25415475af3b5c575cb8682694286b0a88713547df9a8f140af0402ad97f6",
+  "fallback": false,
+  "personas": [
+    "Member",
+    "Front-Desk Staff",
+    "Trainer",
+    "Management"
+  ],
+  "nav": [
+    {
+      "group": null,
+      "items": [
+        {
+          "label": "Membership records",
+          "screen": "members"
+        },
+        {
+          "label": "Renewal payments",
+          "screen": "payments"
+        },
+        {
+          "label": "Class schedule",
+          "screen": "schedule"
+        },
+        {
+          "label": "Class attendance",
+          "screen": "manage-rosters"
+        },
+        {
+          "label": "Attendance reports",
+          "screen": "reports"
+        },
+        {
+          "label": "Expiry reminders",
+          "screen": "reminders"
+        },
+        {
+          "label": "Membership",
+          "screen": "membership"
+        },
+        {
+          "label": "Classes",
+          "screen": "classes"
+        },
+        {
+          "label": "Check-in",
+          "screen": "member-check-in"
+        },
+        {
+          "label": "Check-in",
+          "screen": "desk-check-in"
+        },
+        {
+          "label": "Gym visits",
+          "screen": "gym-visits"
+        },
+        {
+          "label": "Class rosters",
+          "screen": "desk-rosters"
+        },
+        {
+          "label": "My schedule",
+          "screen": "trainer-schedule"
+        }
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "key": "members",
+      "name": "Membership records",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Membership records"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "View record",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Membership records",
+          "columns": [
+            "Member",
+            "Branch",
+            "Current plan",
+            "Expires on",
+            "Status",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [
+        "Active",
+        "Expired"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "payments",
+      "name": "Renewal payments",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Renewal payments"
+        },
+        {
+          "level": 3,
+          "text": "No confirmed renewals yet"
+        }
+      ],
+      "fields": [],
+      "actions": [],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "schedule",
+      "name": "Class schedule",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Class schedule"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Publish class",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "Edit class",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Class schedule",
+          "columns": [
+            "Class",
+            "Starts",
+            "Trainer",
+            "Branch",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [],
+      "states": [],
+      "dialogs": [
+        "publish-class",
+        "edit-class"
+      ]
+    },
+    {
+      "key": "manage-rosters",
+      "name": "Class attendance",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Class attendance"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Open roster",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Class attendance",
+          "columns": [
+            "Class",
+            "Starts",
+            "Branch",
+            "Roster",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [
+        "Not finalized",
+        "Finalized"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "reports",
+      "name": "Attendance reports",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Attendance reports"
+        },
+        {
+          "level": 2,
+          "text": "Present"
+        },
+        {
+          "level": 2,
+          "text": "No-show"
+        },
+        {
+          "level": 2,
+          "text": "Qualifying bookings"
+        }
+      ],
+      "fields": [],
+      "actions": [],
+      "tables": [],
+      "statuses": [
+        "Later release"
+      ],
+      "states": [
+        {
+          "kind": "notice",
+          "text": "Both rates use the same denominator. Consolidated rates use combined bookings, not an average of branch rates."
+        }
+      ],
+      "dialogs": []
+    },
+    {
+      "key": "reminders",
+      "name": "Expiry reminders",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Membership expiry reminders"
+        },
+        {
+          "level": 2,
+          "text": "Reminder schedule"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Days before expiry",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "label": "Save branch override",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [
+        "Later release"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "member-detail",
+      "name": "Member record",
+      "tab": null,
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Alex Morgan"
+        },
+        {
+          "level": 2,
+          "text": "Current membership"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Back to records",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        },
+        {
+          "label": "Edit membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [
+        "Active"
+      ],
+      "states": [],
+      "dialogs": [
+        "edit-membership"
+      ]
+    },
+    {
+      "key": "membership",
+      "name": "Membership",
+      "tab": null,
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Your membership"
+        },
+        {
+          "level": 2,
+          "text": "Unlimited Monthly"
+        },
+        {
+          "level": 2,
+          "text": "Plan your next visit"
+        },
+        {
+          "level": 3,
+          "text": "Classes"
+        },
+        {
+          "level": 3,
+          "text": "QR check-in"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Renew membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "Browse classes",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        },
+        {
+          "label": "Show QR code",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [
+        "Active"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "classes",
+      "name": "Classes",
+      "tab": null,
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Classes"
+        },
+        {
+          "level": 2,
+          "text": "Strength Circuit"
+        },
+        {
+          "level": 2,
+          "text": "Studio Cycle"
+        },
+        {
+          "level": 2,
+          "text": "Mobility Flow"
+        },
+        {
+          "level": 2,
+          "text": "Strength Foundations"
+        },
+        {
+          "level": 2,
+          "text": "Full Body Conditioning"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Book a spot",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "Book a spot",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Cancel booking",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [
+        "4 spots left",
+        "Full",
+        "Confirmed",
+        "Started"
+      ],
+      "states": [],
+      "dialogs": [
+        "book-class",
+        "cancel-booking"
+      ]
+    },
+    {
+      "key": "member-check-in",
+      "name": "Check-in",
+      "tab": null,
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "QR check-in"
+        },
+        {
+          "level": 2,
+          "text": "Alex Morgan"
+        },
+        {
+          "level": 3,
+          "text": "Having trouble scanning?"
+        }
+      ],
+      "fields": [],
+      "actions": [],
+      "tables": [],
+      "statuses": [
+        "Active"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "checkout",
+      "name": "Hosted checkout",
+      "tab": null,
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Hosted checkout"
+        },
+        {
+          "level": 2,
+          "text": "Renewal summary"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Back to membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "renewal-result",
+      "name": "Payment result",
+      "tab": null,
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Payment successful"
+        },
+        {
+          "level": 2,
+          "text": "Payment details"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Back to membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        },
+        {
+          "label": "View membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [
+        "Payment successful"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "desk-check-in--scan",
+      "name": "Check-in",
+      "tab": "Scan QR",
+      "personas": [
+        "Front-Desk Staff"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Gym check-in"
+        },
+        {
+          "level": 3,
+          "text": "Gym visits"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Scanned QR code",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "label": "Verify and check in",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "View gym visits",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "desk-check-in--manual",
+      "name": "Check-in",
+      "tab": "Manual lookup",
+      "personas": [
+        "Front-Desk Staff"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Gym check-in"
+        },
+        {
+          "level": 3,
+          "text": "Gym visits"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Member name or ID",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "label": "Find member",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "View gym visits",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "gym-visits",
+      "name": "Gym visits",
+      "tab": null,
+      "personas": [
+        "Front-Desk Staff"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Gym visits"
+        }
+      ],
+      "fields": [],
+      "actions": [],
+      "tables": [
+        {
+          "label": "Recorded gym visits",
+          "columns": [
+            "Member",
+            "Branch",
+            "Check-in time",
+            "Method"
+          ]
+        }
+      ],
+      "statuses": [],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "desk-rosters",
+      "name": "Class rosters",
+      "tab": null,
+      "personas": [
+        "Front-Desk Staff"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Class rosters"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Open roster",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Class rosters",
+          "columns": [
+            "Class",
+            "Starts",
+            "Branch",
+            "Roster",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [
+        "Not finalized",
+        "Finalized"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "trainer-schedule",
+      "name": "My schedule",
+      "tab": null,
+      "personas": [
+        "Trainer"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "My schedule"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Open roster",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "My schedule",
+          "columns": [
+            "Class",
+            "Starts",
+            "Branch",
+            "Roster",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [
+        "Not finalized"
+      ],
+      "states": [],
+      "dialogs": []
+    },
+    {
+      "key": "roster-detail",
+      "name": "Class roster",
+      "tab": null,
+      "personas": [
+        "Management",
+        "Front-Desk Staff",
+        "Trainer"
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "text": "Mobility Flow"
+        },
+        {
+          "level": 2,
+          "text": "Roster details"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Back to classes",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost"
+          ]
+        },
+        {
+          "label": "Mark present",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        },
+        {
+          "label": "Finalize roster",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Booked members",
+          "columns": [
+            "Booked member",
+            "Attendance",
+            "Action"
+          ]
+        }
+      ],
+      "statuses": [
+        "Not finalized",
+        "Unmarked"
+      ],
+      "states": [
+        {
+          "kind": "notice",
+          "text": "Attendance can be corrected here after front-desk staff or the assigned trainer finalizes the roster."
+        }
+      ],
+      "dialogs": [
+        "correct-attendance",
+        "finalize-roster"
+      ]
+    }
+  ],
+  "dialogs": [
+    {
+      "key": "edit-membership",
+      "name": "Edit membership",
+      "screen": "member-detail",
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Edit membership"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Current plan",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Expiry date",
+          "type": "date",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Save membership",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Save membership"
+      ]
+    },
+    {
+      "key": "publish-class",
+      "name": "Publish class",
+      "screen": "schedule",
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Publish class"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Class name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "label": "Start time (UTC)",
+          "type": "datetime-local",
+          "required": true
+        },
+        {
+          "label": "Assigned trainer",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Maya Chen",
+            "Leo Rivera"
+          ]
+        },
+        {
+          "label": "Branch",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Riverside"
+          ]
+        },
+        {
+          "label": "Available places",
+          "type": "number",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Publish class",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Publish class"
+      ]
+    },
+    {
+      "key": "edit-class",
+      "name": "Edit class",
+      "screen": "schedule",
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Edit class"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Start time (UTC)",
+          "type": "datetime-local",
+          "required": true
+        },
+        {
+          "label": "Assigned trainer",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Maya Chen",
+            "Leo Rivera"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Save schedule",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Save schedule"
+      ]
+    },
+    {
+      "key": "correct-attendance",
+      "name": "Correct attendance",
+      "screen": "roster-detail",
+      "personas": [
+        "Management"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Correct attendance"
+        }
+      ],
+      "fields": [
+        {
+          "label": "Attendance status",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Present",
+            "No-show"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Save correction",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Save correction"
+      ]
+    },
+    {
+      "key": "book-class",
+      "name": "Book class",
+      "screen": "classes",
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Book class"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Confirm booking",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Confirm booking"
+      ]
+    },
+    {
+      "key": "cancel-booking",
+      "name": "Cancel booking",
+      "screen": "classes",
+      "personas": [
+        "Member"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Cancel booking"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Cancel booking",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Cancel booking"
+      ]
+    },
+    {
+      "key": "finalize-roster",
+      "name": "Finalize roster",
+      "screen": "roster-detail",
+      "personas": [
+        "Front-Desk Staff",
+        "Trainer"
+      ],
+      "headings": [
+        {
+          "level": 2,
+          "text": "Finalize roster"
+        }
+      ],
+      "fields": [],
+      "actions": [
+        {
+          "label": "Close dialog",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-ghost",
+            "btn-icon"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-secondary"
+          ]
+        },
+        {
+          "label": "Finalize roster",
+          "element": "button",
+          "classes": [
+            "btn",
+            "btn-primary"
+          ]
+        }
+      ],
+      "tables": [],
+      "statuses": [],
+      "states": [],
+      "footer_actions": [
+        "Cancel",
+        "Finalize roster"
+      ]
+    }
+  ],
+  "formats": {
+    "examples": [
+      {
+        "fn": "date",
+        "input": "2026-01-04",
+        "output": "Jan 4, 2026"
+      },
+      {
+        "fn": "date",
+        "input": "2027-01-04",
+        "output": "Jan 4, 2027"
+      },
+      {
+        "fn": "dateTime",
+        "input": 1799055000000,
+        "output": "Jan 4, 4:30 AM EST"
+      },
+      {
+        "fn": "period",
+        "input": [
+          2027,
+          1
+        ],
+        "output": "Q1 2027"
+      }
+    ]
+  },
+  "fonts": {
+    "body": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "h1": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "btn": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+  },
+  "prototype_only": [
+    {
+      "id": "persona-switcher",
+      "description": "Switches between personas for review",
+      "selector": "#persona"
+    },
+    {
+      "id": "management-scope",
+      "description": "Switches between the two documented management access scopes",
+      "selector": "#scope"
+    },
+    {
+      "id": "sample-data",
+      "description": "Identifies demonstration records and environment",
+      "selector": "#environment"
+    },
+    {
+      "id": "checkout-preview",
+      "description": "Simulates provider checkout outcomes without accepting or charging a card",
+      "selector": "#checkout-preview"
+    },
+    {
+      "id": "provider-update",
+      "description": "Simulates a later confirmation for a pending provider payment",
+      "selector": "[data-action=confirm-payment]"
+    },
+    {
+      "id": "qr-preview",
+      "description": "Supplies representative scan values and simulates an outage without using a camera or a live service",
+      "selector": "#qr-preview"
+    },
+    {
+      "id": "email-preview",
+      "description": "Represents confirmation email delivery without sending mail",
+      "selector": ".email-preview"
+    },
+    {
+      "id": "reminder-preview",
+      "description": "Previews send-time eligibility and future dates without sending reminders",
+      "selector": "#reminder-preview"
+    }
+  ]
+}

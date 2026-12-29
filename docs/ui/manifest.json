@@ -1,0 +1,169 @@
+{
+  "source_sha256": "d4c25415475af3b5c575cb8682694286b0a88713547df9a8f140af0402ad97f6",
+  "files": [
+    {
+      "path": "components.css",
+      "size": 13697
+    },
+    {
+      "path": "dialogs/book-class.html",
+      "size": 1031
+    },
+    {
+      "path": "dialogs/cancel-booking.html",
+      "size": 1052
+    },
+    {
+      "path": "dialogs/correct-attendance.html",
+      "size": 1180
+    },
+    {
+      "path": "dialogs/correct-attendance.png",
+      "size": 83026
+    },
+    {
+      "path": "dialogs/edit-class.html",
+      "size": 1331
+    },
+    {
+      "path": "dialogs/edit-class.png",
+      "size": 89097
+    },
+    {
+      "path": "dialogs/edit-membership.html",
+      "size": 1254
+    },
+    {
+      "path": "dialogs/edit-membership.png",
+      "size": 75840
+    },
+    {
+      "path": "dialogs/finalize-roster.html",
+      "size": 1059
+    },
+    {
+      "path": "dialogs/publish-class.html",
+      "size": 1793
+    },
+    {
+      "path": "dialogs/publish-class.png",
+      "size": 91622
+    },
+    {
+      "path": "digest.md",
+      "size": 7430
+    },
+    {
+      "path": "screens/checkout.html",
+      "size": 1039
+    },
+    {
+      "path": "screens/classes.html",
+      "size": 4635
+    },
+    {
+      "path": "screens/desk-check-in--manual.html",
+      "size": 2349
+    },
+    {
+      "path": "screens/desk-check-in--scan.html",
+      "size": 2458
+    },
+    {
+      "path": "screens/desk-rosters.html",
+      "size": 1575
+    },
+    {
+      "path": "screens/gym-visits.html",
+      "size": 1014
+    },
+    {
+      "path": "screens/manage-rosters.html",
+      "size": 1607
+    },
+    {
+      "path": "screens/manage-rosters.png",
+      "size": 93174
+    },
+    {
+      "path": "screens/member-check-in.html",
+      "size": 5020
+    },
+    {
+      "path": "screens/member-detail.html",
+      "size": 1306
+    },
+    {
+      "path": "screens/member-detail.png",
+      "size": 59722
+    },
+    {
+      "path": "screens/members.html",
+      "size": 1863
+    },
+    {
+      "path": "screens/members.png",
+      "size": 78050
+    },
+    {
+      "path": "screens/membership.html",
+      "size": 4306
+    },
+    {
+      "path": "screens/payments.html",
+      "size": 1138
+    },
+    {
+      "path": "screens/payments.png",
+      "size": 58721
+    },
+    {
+      "path": "screens/reminders.html",
+      "size": 1380
+    },
+    {
+      "path": "screens/reminders.png",
+      "size": 86125
+    },
+    {
+      "path": "screens/renewal-result.html",
+      "size": 1300
+    },
+    {
+      "path": "screens/reports.html",
+      "size": 1461
+    },
+    {
+      "path": "screens/reports.png",
+      "size": 70113
+    },
+    {
+      "path": "screens/roster-detail.html",
+      "size": 1696
+    },
+    {
+      "path": "screens/roster-detail.png",
+      "size": 68608
+    },
+    {
+      "path": "screens/schedule.html",
+      "size": 1253
+    },
+    {
+      "path": "screens/schedule.png",
+      "size": 82211
+    },
+    {
+      "path": "screens/trainer-schedule.html",
+      "size": 1582
+    },
+    {
+      "path": "tokens.css",
+      "size": 4863
+    },
+    {
+      "path": "ui-contract.json",
+      "size": 27487
+    }
+  ]
+}
