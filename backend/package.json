@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "start": "node preview.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true,
+  "type": "module"
+}
+

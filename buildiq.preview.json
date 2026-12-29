@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "processes": [
+    {
+      "type": "node",
+      "workdir": "backend"
+    },
+    {
+      "type": "react",
+      "workdir": "frontend"
+    }
+  ]
+}
+
