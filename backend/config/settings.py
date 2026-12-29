@@ -1,3 +1,5 @@
+"""Django settings for the Flow vcheck preview API and worker runtime."""
+
 from __future__ import annotations
 
 import os
@@ -8,6 +10,7 @@ from urllib.parse import urlparse
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "local-preview-development-key")
+MANAGED_IDENTITY_SHARED_SECRET = os.environ.get("MANAGED_IDENTITY_SHARED_SECRET", "")
 DEBUG = os.environ.get("DJANGO_DEBUG", "false").lower() == "true"
 ALLOWED_HOSTS = [host.strip() for host in os.environ.get("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,0.0.0.0").split(",") if host.strip()]
 CSRF_TRUSTED_ORIGINS = [origin.strip() for origin in os.environ.get("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",") if origin.strip()]
