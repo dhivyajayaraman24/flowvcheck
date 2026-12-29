@@ -18,10 +18,12 @@ export default [
         describe: "readonly",
         expect: "readonly",
         fetch: "readonly",
+        HTMLDialogElement: "readonly",
         module: "readonly",
         process: "readonly",
         require: "readonly",
-        test: "readonly"
+        test: "readonly",
+        window: "readonly"
       }
     },
     rules: {
