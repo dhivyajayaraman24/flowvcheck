@@ -1,0 +1,290 @@
+{
+  "feature": "FEAT-000",
+  "taskId": "TASK-004",
+  "runId": "80ae5780be1c4626a67d71b6c949a148",
+  "generatedAt": "2026-12-29T00:00:00Z",
+  "scenarioClocks": {
+    "foundationHealth": "2027-01-04T09:00:00Z",
+    "foundationShell": "2027-01-04T09:05:00Z",
+    "verifiedInvitationAcceptance": "2027-01-04T09:10:00Z",
+    "consumedInvitationReuse": "2027-01-04T09:15:00Z",
+    "ambiguousInvitationAcceptance": "2027-01-04T09:20:00Z"
+  },
+  "fixtures": {
+    "branches": [
+      {
+        "id": "branch-riverside-west",
+        "code": "riverside-west",
+        "name": "Riverside West",
+        "active": true,
+        "createdAt": "2026-12-15T14:00:00Z"
+      }
+    ],
+    "surfaceSessions": [
+      {
+        "id": "session-management-released",
+        "persona": "branch_manager",
+        "authenticated": true,
+        "identityRef": "identity-manager-camden",
+        "roles": ["branch_manager"],
+        "scope": {
+          "branches": ["branch-riverside-west"],
+          "allBranches": false
+        },
+        "capabilities": ["membership_records", "renewal_payments", "class_schedule", "class_attendance"],
+        "releasedSurfaces": ["management"],
+        "effectiveAt": "2027-01-04T09:05:00Z"
+      },
+      {
+        "id": "session-member-released",
+        "persona": "member",
+        "authenticated": true,
+        "identityRef": "identity-member-lina",
+        "roles": ["member"],
+        "scope": {
+          "branches": ["branch-riverside-west"],
+          "allBranches": false
+        },
+        "capabilities": ["member_membership", "member_classes", "member_check_in"],
+        "releasedSurfaces": ["member"],
+        "effectiveAt": "2027-01-04T09:05:00Z"
+      }
+    ],
+    "identities": [
+      {
+        "id": "identity-manager-camden",
+        "managedSubject": "managed-subject-manager-camden",
+        "email": "camden.manager@example.test",
+        "displayName": "Camden Vale",
+        "mfaVerified": true,
+        "createdAt": "2026-12-15T14:05:00Z"
+      },
+      {
+        "id": "identity-member-lina",
+        "managedSubject": "managed-subject-member-lina",
+        "email": "lina.ortiz@example.test",
+        "displayName": "Lina Ortiz",
+        "mfaVerified": false,
+        "createdAt": "2026-12-15T14:10:00Z"
+      },
+      {
+        "id": "identity-member-cato",
+        "managedSubject": "managed-subject-member-cato",
+        "email": "cato.reed@example.test",
+        "displayName": "Cato Reed",
+        "mfaVerified": false,
+        "createdAt": "2026-12-15T14:15:00Z"
+      },
+      {
+        "id": "identity-member-soren",
+        "managedSubject": "managed-subject-member-soren",
+        "email": "shared.family@example.test",
+        "displayName": "Soren Pike",
+        "mfaVerified": false,
+        "createdAt": "2026-12-15T14:20:00Z"
+      }
+    ],
+    "importedMemberRecords": [
+      {
+        "id": "imported-member-lina",
+        "sourceSystem": "controlled-import",
+        "sourceRecordId": "RIV-W-1001",
+        "branchRef": "branch-riverside-west",
+        "fullName": "Lina Ortiz",
+        "email": "lina.ortiz@example.test",
+        "normalizedEmail": "lina.ortiz@example.test",
+        "verificationStatus": "imported",
+        "requiresManualVerification": false,
+        "createdAt": "2026-12-15T14:30:00Z"
+      },
+      {
+        "id": "imported-member-cato",
+        "sourceSystem": "controlled-import",
+        "sourceRecordId": "RIV-W-1002",
+        "branchRef": "branch-riverside-west",
+        "fullName": "Cato Reed",
+        "email": "cato.reed@example.test",
+        "normalizedEmail": "cato.reed@example.test",
+        "verificationStatus": "linked",
+        "requiresManualVerification": false,
+        "createdAt": "2026-12-15T14:35:00Z"
+      },
+      {
+        "id": "imported-member-soren",
+        "sourceSystem": "controlled-import",
+        "sourceRecordId": "RIV-W-1003",
+        "branchRef": "branch-riverside-west",
+        "fullName": "Soren Pike",
+        "email": "shared.family@example.test",
+        "normalizedEmail": "shared.family@example.test",
+        "verificationStatus": "imported",
+        "requiresManualVerification": false,
+        "createdAt": "2026-12-15T14:40:00Z"
+      },
+      {
+        "id": "imported-member-tessa",
+        "sourceSystem": "controlled-import",
+        "sourceRecordId": "RIV-W-1004",
+        "branchRef": "branch-riverside-west",
+        "fullName": "Tessa Pike",
+        "email": "shared.family@example.test",
+        "normalizedEmail": "shared.family@example.test",
+        "verificationStatus": "imported",
+        "requiresManualVerification": false,
+        "createdAt": "2026-12-15T14:45:00Z"
+      }
+    ],
+    "invitations": [
+      {
+        "id": "11111111-1111-4111-8111-111111111111",
+        "fixtureId": "invitation-verified-unused",
+        "importedRecordRef": "imported-member-lina",
+        "intendedEmail": "lina.ortiz@example.test",
+        "tokenLabel": "verified-unused-token",
+        "tokenHash": "sha256:5bf7380af365437d6c8b051c0128f1c7c31215e21a4973b7b6908127b39e9f42",
+        "status": "active",
+        "expiresAt": "2027-01-11T09:10:00Z",
+        "acceptedAt": null,
+        "consumedByIdentityRef": null,
+        "createdAt": "2027-01-04T09:00:00Z"
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222222",
+        "fixtureId": "invitation-consumed",
+        "importedRecordRef": "imported-member-cato",
+        "intendedEmail": "cato.reed@example.test",
+        "tokenLabel": "consumed-token",
+        "tokenHash": "sha256:aa84df23f1e091c2d6324f382d2b189e55f9d35b5af57daff27fd852e00796b4",
+        "status": "accepted",
+        "expiresAt": "2027-01-11T09:10:00Z",
+        "acceptedAt": "2027-01-04T09:12:00Z",
+        "consumedByIdentityRef": "identity-member-cato",
+        "createdAt": "2027-01-04T09:00:00Z"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333333",
+        "fixtureId": "invitation-ambiguous-address",
+        "importedRecordRef": "imported-member-soren",
+        "intendedEmail": "shared.family@example.test",
+        "tokenLabel": "ambiguous-token",
+        "tokenHash": "sha256:f69fa961a41fb7787fef928ef77fed7871d4091cb4d50c8671d4f7192a05a189",
+        "status": "active",
+        "expiresAt": "2027-01-11T09:10:00Z",
+        "acceptedAt": null,
+        "consumedByIdentityRef": null,
+        "createdAt": "2027-01-04T09:00:00Z"
+      }
+    ],
+    "membershipLinks": [
+      {
+        "id": "member-link-cato",
+        "importedRecordRef": "imported-member-cato",
+        "identityRef": "identity-member-cato",
+        "invitationRef": "invitation-consumed",
+        "verifiedAt": "2027-01-04T09:12:00Z"
+      }
+    ],
+    "apiExchanges": [
+      {
+        "id": "api-health-reachable",
+        "method": "GET",
+        "path": "/api/health",
+        "serviceAvailable": true,
+        "responseStatus": 200,
+        "responseBody": {
+          "status": "ok"
+        }
+      },
+      {
+        "id": "api-health-unavailable",
+        "method": "GET",
+        "path": "/api/health",
+        "serviceAvailable": false,
+        "responseStatus": 503,
+        "responseBody": {
+          "status": "unavailable",
+          "message": "Service unavailable"
+        }
+      },
+      {
+        "id": "api-accept-verified-unused",
+        "method": "POST",
+        "path": "/api/v1/invitations/{id}/accept",
+        "invitationRef": "invitation-verified-unused",
+        "identityRef": "identity-member-lina",
+        "requestClockRef": "verifiedInvitationAcceptance",
+        "responseStatus": 200,
+        "responseBody": {
+          "status": "linked",
+          "importedRecordRef": "imported-member-lina",
+          "identityRef": "identity-member-lina"
+        }
+      },
+      {
+        "id": "api-reuse-consumed",
+        "method": "POST",
+        "path": "/api/v1/invitations/{id}/accept",
+        "invitationRef": "invitation-consumed",
+        "identityRef": "identity-member-lina",
+        "requestClockRef": "consumedInvitationReuse",
+        "responseStatus": 409,
+        "responseBody": {
+          "status": "already_consumed",
+          "message": "Invitation is already consumed"
+        }
+      },
+      {
+        "id": "api-accept-ambiguous",
+        "method": "POST",
+        "path": "/api/v1/invitations/{id}/accept",
+        "invitationRef": "invitation-ambiguous-address",
+        "identityRef": "identity-member-soren",
+        "requestClockRef": "ambiguousInvitationAcceptance",
+        "responseStatus": 409,
+        "responseBody": {
+          "status": "manual_verification_required",
+          "message": "Staff verification is required"
+        }
+      }
+    ],
+    "formatExamples": [
+      {
+        "id": "format-date-current",
+        "kind": "date",
+        "input": "2026-01-04",
+        "expected": "Jan 4, 2026"
+      },
+      {
+        "id": "format-date-renewal",
+        "kind": "date",
+        "input": "2027-01-04",
+        "expected": "Jan 4, 2027"
+      },
+      {
+        "id": "format-date-time",
+        "kind": "dateTime",
+        "input": 1799055000000,
+        "expected": "Jan 4, 4:30 AM EST"
+      },
+      {
+        "id": "format-quarter",
+        "kind": "period",
+        "input": [2027, 1],
+        "expected": "Q1 2027"
+      }
+    ]
+  },
+  "scenarios": {
+    "FAC-001": ["api-health-reachable", "api-health-unavailable"],
+    "FAC-002": ["session-management-released", "format-date-current", "format-date-renewal", "format-date-time", "format-quarter"],
+    "FAC-003": [
+      "invitation-verified-unused",
+      "invitation-consumed",
+      "invitation-ambiguous-address",
+      "api-accept-verified-unused",
+      "api-reuse-consumed",
+      "api-accept-ambiguous",
+      "member-link-cato"
+    ]
+  }
+}
